@@ -40,5 +40,45 @@
       }
     ],
     "generated": "2026-11-28 08:00"
+  },
+  "evening": {
+    "news": [
+      {
+        "title": "南昌：老字号市集促消费",
+        "url": "https://photo.cctv.com/2026/11/28/PHOAm9fL5Wa82bziyFoaxLMD261128.shtml",
+        "time": "2026-11-28 10:32:12",
+        "summary": "11月27日，2026江西南昌第四届老字号嘉年华促消费市集活动在南昌市西湖区大悦城启动。本次活动以“国货潮品 焕彩焕新”为主题，邀请全省148家优秀老字号、地方特色、非遗及文创企业参与，通过现场制作、产品品鉴、互动体验等方式，展示老字号的传统技艺与文化内涵，营造沉浸式消费场景。",
+        "image": "https://p1.img.cctvpic.com/photoworkspace/2026/11/28/2026112810051771618.png"
+      },
+      {
+        "title": "浙江金华：鹿女湖之晨",
+        "url": "https://photo.cctv.com/2026/11/28/PHOAHNJesnDMtUHz1MTXVqFs261128.shtml",
+        "time": "2026-11-28 11:15:58",
+        "summary": "11月28日，浙江金华鹿女湖清晨风光。",
+        "image": "https://p5.img.cctvpic.com/photoworkspace/2026/11/28/2026112810183765782.jpg"
+      },
+      {
+        "title": "安徽庐江：候鸟翩跹入画来",
+        "url": "https://photo.cctv.com/2026/11/28/PHOA5CfSwdTd5OVzHPkrHVQM261128.shtml",
+        "time": "2026-11-28 11:06:03",
+        "summary": "安徽庐江黄陂湖湿地，成群候鸟在落日余晖中盘旋飞舞，与远山、水面相映成景，勾勒出一幅冬日生态画卷。",
+        "image": "https://p5.img.cctvpic.com/photoworkspace/2026/11/28/2026112810152892700.jpg"
+      },
+      {
+        "title": "我国成功发射遥感五十号04星",
+        "url": "https://photo.cctv.com/2026/11/28/PHOAdn2SUconTYIf21b0maWQ261128.shtml",
+        "time": "2026-11-28 10:37:39",
+        "summary": "11月27日21时05分，我国在太原卫星发射中心使用长征六号改运载火箭，成功将遥感五十号04星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。",
+        "image": "https://p3.img.cctvpic.com/photoworkspace/2026/11/28/2026112810104324176.png"
+      },
+      {
+        "title": "【新思想引领新征程】古韵融新潮 非遗焕发时代光彩",
+        "url": "https://news.cctv.com/2026/11/28/ARTIPCiTDITo19O0igK64nG0261128.shtml",
+        "time": "2026-11-28 19:48:12",
+        "summary": "非物质文化遗产是中华优秀传统文化的重要组成部分，是中华文明绵延传承的生动见证。",
+        "image": "https://p2.img.cctvpic.com/photoworkspace/2026/11/28/2026112819423688061.png"
+      }
+    ],
+    "generated": "2026-11-28 20:00"
   }
 }
