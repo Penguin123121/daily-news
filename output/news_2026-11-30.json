@@ -1,0 +1,44 @@
+{
+  "date": "2026-11-30",
+  "weekday": "周一",
+  "morning": {
+    "news": [
+      {
+        "title": "三名航天员顺利出舱，“天宫”神秘礼物揭晓",
+        "url": "https://news.cctv.com/2026/11/30/ARTIEPGaFuIHwhIJykptyScV261130.shtml",
+        "time": "2026-11-30 07:34:52",
+        "summary": "据中国载人航天工程办公室消息，北京时间2026年11月30日5时21分，神舟二十三号载人飞船返回舱在东风着陆场成功着陆，现场医监医保人员确认航天员张志远、黎家盈、穆罕默德·齐尚·阿里身体状态良好，神舟二十三号载人飞行任务取得圆满成功，首次中外航天员联合飞行顺利完成。",
+        "image": "https://p4.img.cctvpic.com/photoworkspace/2026/11/30/2026113007311252070.jpg"
+      },
+      {
+        "title": "北京今日北风劲吹阵风可达6级 最高气温将升至15℃",
+        "url": "https://news.cctv.com/2026/11/30/ARTIZOQI5R2ltE34vrOy6pMS261130.shtml",
+        "time": "2026-11-30 07:19:53",
+        "summary": "未来三天（11月30日至12月2日），北京将维持晴朗干燥的天气格局。明后两天，北京仍以晴到多云天气为主，风力不大，最高气温将回落至10℃，最低气温在冰点附近徘徊。",
+        "image": "https://p3.img.cctvpic.com/photoworkspace/2026/11/30/2026113007191715425.jpg"
+      },
+      {
+        "title": "西班牙人民党宣布赢得议会选举",
+        "url": "https://news.cctv.com/2026/11/30/ARTIotHHkHRjvrPNzY6zYFRu261130.shtml",
+        "time": "2026-11-30 06:51:18",
+        "summary": "当地时间11月29日晚，西班牙人民党宣布赢得本次议会选举。随后，西班牙内政部宣布人民党获得众议院最多议席，赢得大选。",
+        "image": "https://p3.img.cctvpic.com/photoworkspace/2026/11/30/2026113006502476771.jpg"
+      },
+      {
+        "title": "返回舱成功着陆 神舟二十三号载人飞行任务取得圆满成功",
+        "url": "https://news.cctv.com/2026/11/30/ARTIFMbdmDuyCB4SFf1jRa7U261130.shtml",
+        "time": "2026-11-30 05:52:13",
+        "summary": "航天员张志远、黎家盈、穆罕默德·齐尚·阿里身体状态良好，神舟二十三号返回任务取得圆满成功。",
+        "image": "https://p4.img.cctvpic.com/photoworkspace/2026/11/30/2026113005511136199.jpg"
+      },
+      {
+        "title": "刚果（金）本轮埃博拉疫情死亡病例超6000例",
+        "url": "https://news.cctv.com/2026/11/30/ARTIi5XGFBnvnDpDhEYubzDo261129.shtml",
+        "time": "2026-11-30 05:10:42",
+        "summary": "刚果（金）卫生部门当地时间11月29日公布的最新数据显示，该国本轮埃博拉疫情已累计报告确诊病例12254例，其中6025人死亡，疫情已蔓延至8个省份。",
+        "image": "https://p2.img.cctvpic.com/photoworkspace/2026/11/29/2026112923351929580.jpg"
+      }
+    ],
+    "generated": "2026-11-30 08:00"
+  }
+}

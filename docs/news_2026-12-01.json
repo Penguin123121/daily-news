@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-01",
+  "weekday": "周二",
+  "morning": {
+    "news": [
+      {
+        "title": "如何用心呵护，给每个孩子“适合的教育”",
+        "url": "https://news.cctv.com/2026/12/01/ARTI7h2CGldD66vhK0vIUzZP261201.shtml",
+        "time": "2026-12-01 07:46:35",
+        "summary": "随着融合教育推进，越来越多像小佳一样的特殊儿童走进普通班级。当“随班就读”成为常态，不少普通学校教师却面临挑战：如何读懂学生差异，开展适配性教学？",
+        "image": "https://p4.img.cctvpic.com/photoworkspace/2026/12/01/2026120107444454233.jpg"
+      },
+      {
+        "title": "国产轻型直升机首次完成应急漂浮试飞",
+        "url": "https://news.cctv.com/2026/12/01/ARTIdNJ7MNsP4tbo3AD80kn2261201.shtml",
+        "time": "2026-12-01 07:38:24",
+        "summary": "我国自主研制的“吉祥鸟”AC311A轻型直升机近日在江西省景德镇市顺利完成应急漂浮试飞。此次试飞属于一类风险试飞科目，是国产轻型直升机首次开展应急漂浮试飞，填补了国产轻型直升机应急漂浮系统研制空白。",
+        "image": "https://p2.img.cctvpic.com/photoworkspace/2026/12/01/2026120107355669506.jpg"
+      },
+      {
+        "title": "帮别人买高铁票 线上也能代开发票了！新规12月1日起施行",
+        "url": "https://news.cctv.com/2026/12/01/ARTIAg3zUrCNNEJ8i9iC7p4b261201.shtml",
+        "time": "2026-12-01 07:19:32",
+        "summary": "帮别人买的高铁票，想开发票，还得联系乘车人？",
+        "image": "https://p1.img.cctvpic.com/photoworkspace/2026/12/01/2026120107162167581.jpg"
+      },
+      {
+        "title": "首次在中国举办 第21届非遗大会将审议64项非遗申报",
+        "url": "https://news.cctv.com/2026/12/01/ARTIiZqfAOISJpOx81lYLHzx261201.shtml",
+        "time": "2026-12-01 07:19:02",
+        "summary": "联合国教科文组织保护非物质文化遗产政府间委员会第21届常会，11月30日至12月5日在福建厦门举行。这是非遗大会首次在我国举办，期间将审议全球82个国家提交的64项非遗申报，包括18个多国联合申报项目。",
+        "image": "https://p4.img.cctvpic.com/photoworkspace/2026/12/01/2026120107125350560.jpg"
+      },
+      {
+        "title": "安徽合肥至蚌埠高铁动态检测试验时速达385公里",
+        "url": "https://news.cctv.com/2026/12/01/ARTIqWUPQJrgnEAFDOody5v9261201.shtml",
+        "time": "2026-12-01 07:17:34",
+        "summary": "合肥至蚌埠高速铁路安全标准示范线建设工程取得新进展，高速综合检测列车动态检测最高试验时速达385公里，各项设备指标表现良好。",
+        "image": "https://p1.img.cctvpic.com/photoworkspace/2026/12/01/2026120107165285047.jpg"
+      }
+    ],
+    "generated": "2026-12-01 08:00"
+  }
+}
