@@ -40,5 +40,45 @@
       }
     ],
     "generated": "2026-12-02 08:00"
+  },
+  "evening": {
+    "news": [
+      {
+        "title": "广西柳江：特色活动润童心",
+        "url": "https://photo.cctv.com/2026/12/02/PHOAGFQQdf9rbrEvPXwwmHEg261202.shtml",
+        "time": "2026-12-02 11:01:18",
+        "summary": "近年来，广西柳州市柳江区积极开展丰富多彩的阳光体育大课间活动，将竹竿舞、抛绣球、腰鼓舞等融入体育运动中，让学生在享受运动快乐、提高身体素质的同时，传承优秀传统文化。",
+        "image": "https://p5.img.cctvpic.com/photoworkspace/2026/12/02/2026120210392259419.png"
+      },
+      {
+        "title": "田湾核电7号机组正式投产",
+        "url": "https://photo.cctv.com/2026/12/02/PHOAKehY245XvwrEM12X41ym261202.shtml",
+        "time": "2026-12-02 10:59:21",
+        "summary": "12月1日，记者从江苏核电有限公司获悉，田湾核电7号机组具备商运条件，正式投产。",
+        "image": "https://p1.img.cctvpic.com/photoworkspace/2026/12/02/2026120210353798897.png"
+      },
+      {
+        "title": "安徽黟县：冬日古村人气旺",
+        "url": "https://photo.cctv.com/2026/12/02/PHOAZWx9XNG2YavGG9TLNfn4261202.shtml",
+        "time": "2026-12-02 11:08:06",
+        "summary": "游客在黄山市黟县宏村景区游览，粉墙黛瓦映碧水，冬日古村人气旺。",
+        "image": "https://p1.img.cctvpic.com/photoworkspace/2026/12/02/2026120210451462356.jpg"
+      },
+      {
+        "title": "苏州：天平山“五彩枫”层林尽染迎客来",
+        "url": "https://photo.cctv.com/2026/12/02/PHOAftICSZt2l59KzhO7I6T0261202.shtml",
+        "time": "2026-12-02 11:07:00",
+        "summary": "初冬时节，苏州天平山景区成片枫林霜染如花，灿若红霞，在冬日阳光映照下的“五彩枫”叶愈发浓烈，构成了一幅漫山红遍的绚烂画卷，吸引众多市民游客纷至沓来，乐享色彩斑斓的浪漫景色。",
+        "image": "https://p4.img.cctvpic.com/photoworkspace/2026/12/02/2026120210430230524.jpg"
+      },
+      {
+        "title": "《习近平谈治国理政》第五卷阿拉伯文版埃及推介会在开罗举行",
+        "url": "https://news.cctv.com/2026/12/02/ARTIJLZu8hkL0sdwzAsLliZU261202.shtml",
+        "time": "2026-12-02 19:31:57",
+        "summary": "《习近平谈治国理政》第五卷阿拉伯文版埃及推介会12月1日在开罗举行，会议主题为“推进中埃命运共同体建设”。",
+        "image": "https://p4.img.cctvpic.com/photoworkspace/2026/12/02/2026120219243713003.jpg"
+      }
+    ],
+    "generated": "2026-12-02 20:00"
   }
 }

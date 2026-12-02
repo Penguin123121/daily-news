@@ -40,5 +40,45 @@
       }
     ],
     "generated": "2026-12-01 08:00"
+  },
+  "evening": {
+    "news": [
+      {
+        "title": "湖北武汉：候鸟翔集沉湖湿地",
+        "url": "https://photo.cctv.com/2026/12/01/PHOA0lsgddv9oKBbZMV4138b261201.shtml",
+        "time": "2026-12-01 10:03:28",
+        "summary": "入冬以来，武汉沉湖国际重要湿地迎来大批候鸟。截至目前，沉湖湿地累计记录鸟类306种。",
+        "image": "https://p1.img.cctvpic.com/photoworkspace/2026/12/01/2026120110031058758.jpg"
+      },
+      {
+        "title": "广西北海：跨海特大桥加紧施工",
+        "url": "https://photo.cctv.com/2026/12/01/PHOAiljDrujXzVaSrnWWC0Ks261201.shtml",
+        "time": "2026-12-01 10:00:53",
+        "summary": "日前，在广西北部湾，合（浦）湛（江）高铁铁山港跨海特大桥正加紧施工。该桥是合湛高铁控制性工程，项目建成后，将密切粤桂往来，畅通北部湾交通，助力北部湾沿海城市群高质量发展。",
+        "image": "https://p4.img.cctvpic.com/photoworkspace/2026/12/01/2026120110001618084.jpg"
+      },
+      {
+        "title": "安徽黄山：初冬奇墅湖雾霭缥缈",
+        "url": "https://photo.cctv.com/2026/12/01/PHOAdTGZbPDDHpsPJNKWwHBt261201.shtml",
+        "time": "2026-12-01 09:57:48",
+        "summary": "11月30日，安徽黄山奇墅湖雾霭缥缈。初冬奇墅湖畔晨雾蒸腾，晨曦的霞光洒满湖面，水中杉树秋色斑斓。群山环抱的奇墅湖雾气氤氲，晨曦初露的阳光洒满湖面，流光闪烁。",
+        "image": "https://p3.img.cctvpic.com/photoworkspace/2026/12/01/2026120109573291330.jpg"
+      },
+      {
+        "title": "上海：延中绿地五彩斑斓",
+        "url": "https://photo.cctv.com/2026/12/01/PHOAN0ZpzYWbx8cAQkS2XYd3261201.shtml",
+        "time": "2026-12-01 09:52:47",
+        "summary": "11月30日，上海，深秋的延中绿地树叶五彩斑斓，吸引市民前来赏景拍照。",
+        "image": "https://p2.img.cctvpic.com/photoworkspace/2026/12/01/2026120109521028709.jpg"
+      },
+      {
+        "title": "时政画说丨从平壤到北京",
+        "url": "https://news.cctv.com/2026/12/01/ARTI1g0mFvzWWZ4urOrOnw7G261201.shtml",
+        "time": "2026-12-01 19:58:06",
+        "summary": "12月1日下午，中共中央总书记、中华人民共和国主席习近平在北京人民大会堂北大厅举行仪式，欢迎朝鲜劳动党总书记、朝鲜民主主义人民共和国国务委员长金正恩访华。",
+        "image": "https://p2.img.cctvpic.com/photoworkspace/2026/12/01/2026120119495111951.png"
+      }
+    ],
+    "generated": "2026-12-01 20:00"
   }
 }

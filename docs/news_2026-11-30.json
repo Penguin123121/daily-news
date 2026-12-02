@@ -40,5 +40,45 @@
       }
     ],
     "generated": "2026-11-30 08:00"
+  },
+  "evening": {
+    "news": [
+      {
+        "title": "冬日晨光绘东湖 湖山晓色醉江城",
+        "url": "https://photo.cctv.com/2026/11/30/PHOA3HgdbKGOevutmj6Y76gl261130.shtml",
+        "time": "2026-11-30 11:39:07",
+        "summary": "冬日晨光下，武汉东湖山水相融，尽显江城生态之美。不少游客早起赴湖畔追光，乐享这转瞬即逝的湖山晨景。作为武汉城市生态名片，东湖四季皆景，日出景色更是独一份的江城浪漫。",
+        "image": "https://p5.img.cctvpic.com/photoworkspace/2026/11/30/2026113011385389088.jpg"
+      },
+      {
+        "title": "苏州：虎丘湿地公园层林尽染醉游人",
+        "url": "https://photo.cctv.com/2026/11/30/PHOAItNyOAyqH4JzPFWCkHbZ261130.shtml",
+        "time": "2026-11-30 11:48:11",
+        "summary": "初冬时节，苏州虎丘湿地公园成片水杉、池杉、落羽杉及银杏、乌桕等树木霜染如花，层林尽染，在冬日阳光映照下斑斓色彩愈加浓烈，吸引许多周末市民、游客前来郊游赏景，打卡拍照。",
+        "image": "https://p5.img.cctvpic.com/photoworkspace/2026/11/30/2026113011475463841.jpg"
+      },
+      {
+        "title": "江苏泗洪：洪泽湖湿地晨景如画",
+        "url": "https://photo.cctv.com/2026/11/30/PHOAhgQpRANw4svipEuKHEZ0261130.shtml",
+        "time": "2026-11-30 11:45:55",
+        "summary": "11月29日，江苏泗洪洪泽湖湿地国家级自然保护区，金色晨光洒向湿地，水网蜿蜒交织，彩林层叠斑斓，碧水与霞光相映，勾勒出灵动秀美的生态画卷。",
+        "image": "https://p3.img.cctvpic.com/photoworkspace/2026/11/30/2026113011453327642.jpg"
+      },
+      {
+        "title": "安徽岳西：湖光浮晓雾 茶岭绘新卷",
+        "url": "https://photo.cctv.com/2026/11/30/PHOA30Grkjy96i2DT6E8437k261130.shtml",
+        "time": "2026-11-30 11:43:39",
+        "summary": "11月30日，安徽岳西天堂湖，湖面波光潋滟、薄雾轻笼，与湖畔生态茶园、起伏山峦相融，构成一幅水清山秀、茶韵悠长的生态画卷。",
+        "image": "https://p2.img.cctvpic.com/photoworkspace/2026/11/30/2026113011432111501.jpg"
+      },
+      {
+        "title": "《习近平的文化情缘》（土耳其语版）在土耳其主流媒体播出",
+        "url": "https://news.cctv.com/2026/11/30/ARTI2NnWZoNb8umMtIkqSjDN261130.shtml",
+        "time": "2026-11-30 19:47:00",
+        "summary": "由中国中央广播电视总台制作的专题片《习近平的文化情缘》（土耳其语版）29日在土耳其伊斯坦布尔举办启播活动。",
+        "image": "https://p1.img.cctvpic.com/photoworkspace/2026/11/30/2026113019425959310.png"
+      }
+    ],
+    "generated": "2026-11-30 20:00"
   }
 }
