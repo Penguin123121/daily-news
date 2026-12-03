@@ -40,5 +40,45 @@
       }
     ],
     "generated": "2026-12-03 08:00"
+  },
+  "evening": {
+    "news": [
+      {
+        "title": "中老铁路带火沿线文旅经济",
+        "url": "https://photo.cctv.com/2026/12/03/PHOATxagbM5Ukb6Yj5xCfx09261203.shtml",
+        "time": "2026-12-03 11:59:50",
+        "summary": "中老铁路开通运营以来，这个铁路站前村庄依托交通区位优势，发展乡村旅游，村民通过开办民宿、咖啡馆等实现增收，昔日的“过路村”逐渐变成“留客村”。",
+        "image": "https://p2.img.cctvpic.com/photoworkspace/2026/12/03/2026120311133856479.png"
+      },
+      {
+        "title": "江西南昌：层林尽染 多彩斑斓",
+        "url": "https://photo.cctv.com/2026/12/03/PHOAc455XaQr4vv261b1IM8p261203.shtml",
+        "time": "2026-12-03 12:02:34",
+        "summary": "江西省南昌市红谷滩区渔舟湾湿地公园，冬日暖阳映照，江畔层林尽染，与房屋、游步道、水系相映成景，勾勒出一幅五彩斑斓的生态画卷。",
+        "image": "https://p2.img.cctvpic.com/photoworkspace/2026/12/03/2026120311242795867.jpg"
+      },
+      {
+        "title": "北京：颐和园鸳鸯越冬觅食",
+        "url": "https://photo.cctv.com/2026/12/03/PHOAJRnCFA1oyup2B5e1abv0261203.shtml",
+        "time": "2026-12-03 12:00:16",
+        "summary": "12月2日，北京颐和园昆明湖畔，一群来此过冬的鸳鸯在此玩耍觅食。",
+        "image": "https://p4.img.cctvpic.com/photoworkspace/2026/12/03/2026120311210880303.jpg"
+      },
+      {
+        "title": "携手推动构建人类命运共同体——习近平主席复信“读懂中国之友”引发与会嘉宾热烈反响",
+        "url": "https://news.cctv.com/2026/12/03/ARTIv96YVg3F5KU7TkdgbjMG261203.shtml",
+        "time": "2026-12-03 19:58:41",
+        "summary": "近日，习近平主席复信“读懂中国之友”引发各界热烈反响。大家表示，习近平主席复信展示了新时代中国愿与世界携手同行、推动构建人类命运共同体的大国担当，要凝聚思想共识、深化务实合作，为“读懂中国”事业贡献力量。",
+        "image": "https://p2.img.cctvpic.com/photoworkspace/2026/12/03/2026120319561516543.png"
+      },
+      {
+        "title": "【勇毅前行开新局——2026年中国经济回望】加快建设先进制造业集群 拓展中国制造新优势",
+        "url": "https://news.cctv.com/2026/12/03/ARTIKqNrq34jZxxDKuijzQup261203.shtml",
+        "time": "2026-12-03 19:56:53",
+        "summary": "今年是“十五五”开局之年。",
+        "image": "https://p2.img.cctvpic.com/photoworkspace/2026/12/03/2026120319510138947.png"
+      }
+    ],
+    "generated": "2026-12-03 20:00"
   }
 }
