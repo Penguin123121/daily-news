@@ -40,5 +40,45 @@
       }
     ],
     "generated": "2026-12-04 08:00"
+  },
+  "evening": {
+    "news": [
+      {
+        "title": "图片故事丨用不听话的双手炒出精彩人生",
+        "url": "https://photo.cctv.com/2026/12/04/PHOAa7dk9ePaKPU3xqnTRpIv261204.shtml",
+        "time": "2026-12-04 09:42:03",
+        "summary": "李湲湲用一双不太听话的手，把一件事“炒”了十年。",
+        "image": "https://p3.img.cctvpic.com/photoworkspace/2026/12/04/2026120409412222290.jpg"
+      },
+      {
+        "title": "非遗万象 美美与共",
+        "url": "https://photo.cctv.com/2026/12/04/PHOAMwAoZFnQbhDzy1G0ITbJ261204.shtml",
+        "time": "2026-12-04 09:22:23",
+        "summary": "各地非遗汇聚鹭岛，弘扬非遗价值，深化交流互鉴。",
+        "image": "https://p2.img.cctvpic.com/photoworkspace/2026/12/04/2026120409220767767.jpg"
+      },
+      {
+        "title": "从设施联通到民心相通——钢铁大动脉绘就中老合作新画卷",
+        "url": "https://photo.cctv.com/2026/12/04/PHOA29sTsewhy0EpgKjzsq7W261204.shtml",
+        "time": "2026-12-04 09:29:15",
+        "summary": "飞驰的列车拉近了两国距离，密切了经贸往来，增进了民心相通。",
+        "image": "https://p1.img.cctvpic.com/photoworkspace/2026/12/04/2026120409274982473.jpg"
+      },
+      {
+        "title": "四川蒲江：机器人果园“赛农活”",
+        "url": "https://photo.cctv.com/2026/12/04/PHOAJ6vNPA96l2BhnLV9z7CK261204.shtml",
+        "time": "2026-12-04 09:35:09",
+        "summary": "12月3日，2026年农业机器人（蒲江）邀请赛在成都市蒲江县举办。",
+        "image": "https://p1.img.cctvpic.com/photoworkspace/2026/12/04/2026120409330874868.jpg"
+      },
+      {
+        "title": "前10个月我国服务贸易保持较快增长",
+        "url": "https://news.cctv.com/2026/12/04/ARTI1keYZ1BbOQ6FBwXzxuOu261204.shtml",
+        "time": "2026-12-04 19:58:43",
+        "summary": "商务部最新数据显示，今年前10个月，我国服务进出口总额63993.9亿元，同比增长8.7%，保持较快增长。",
+        "image": "https://p4.img.cctvpic.com/photoworkspace/2026/12/04/2026120419503174020.jpg"
+      }
+    ],
+    "generated": "2026-12-04 20:00"
   }
 }
