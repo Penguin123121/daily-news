@@ -40,5 +40,45 @@
       }
     ],
     "generated": "2026-12-07 08:00"
+  },
+  "evening": {
+    "news": [
+      {
+        "title": "乌鲁木齐：冰雪活动精彩纷呈",
+        "url": "https://photo.cctv.com/2026/12/07/PHOAhOauM925rLP3wWyAAnMK261207.shtml",
+        "time": "2026-12-07 10:46:54",
+        "summary": "12月6日，乌鲁木齐，精彩冰雪活动持续激活冬季文旅消费。",
+        "image": "https://p4.img.cctvpic.com/photoworkspace/2026/12/07/2026120710452083094.jpg"
+      },
+      {
+        "title": "布达佩斯：“圣诞老人”奔跑多瑙河畔",
+        "url": "https://photo.cctv.com/2026/12/07/PHOAu5236Vd0M7NuyheXyEDN261207.shtml",
+        "time": "2026-12-07 10:38:19",
+        "summary": "在匈牙利布达佩斯，人们等待参加“圣诞老人”跑活动。",
+        "image": "https://p4.img.cctvpic.com/photoworkspace/2026/12/07/2026120710365969173.png"
+      },
+      {
+        "title": "苏州怡园300岁古银杏身披“黄金甲”",
+        "url": "https://photo.cctv.com/2026/12/07/PHOArCS2vUDMdvWWQgaAC3ar261207.shtml",
+        "time": "2026-12-07 10:54:40",
+        "summary": "一株约300岁的古银杏树树叶泛出金黄，为苏州怡园增添了迷人色彩。",
+        "image": "https://p5.img.cctvpic.com/photoworkspace/2026/12/07/2026120710522389999.jpg"
+      },
+      {
+        "title": "四项石油天然气开采领域强制性国家标准发布",
+        "url": "https://news.cctv.com/2026/12/07/ARTIlQ5N1tQYcB4Xxoq3tnZg261207.shtml",
+        "time": "2026-12-07 19:54:43",
+        "summary": "记者今天（7日）了解到，市场监管总局批准发布《地下储气库安全规范》等四项石油天然气开采领域强制性国家标准。《陆上油气田雷电防护安全规范》完善储罐、井场、站场、装卸作业区等全场景防雷体系，统一防雷分区、防护措施、接地配置及检测维护要求。",
+        "image": "https://p5.img.cctvpic.com/photoworkspace/2026/12/07/2026120719491793700.jpg"
+      },
+      {
+        "title": "财政部就修订出台《全国社会保障基金境内投资管理办法》答记者问",
+        "url": "https://news.cctv.com/2026/12/07/ARTIGBcEsxjWD4RxkV3JAy0g261207.shtml",
+        "time": "2026-12-07 19:45:56",
+        "summary": "近日，财政部、人力资源社会保障部公布《全国社会保障基金境内投资管理办法》（财政部 人力资源社会保障部令第117号，以下简称《办法》），自2027年1月1日起施行。答：2001年12月，经国务院批准，财政部和原劳动社会保障部公布施行《全国社会保障基金投资管理暂行办法》（财政部 原劳动和社会保障部令第12号，以下简称12号令），对于规范全国社会保障基金投资运营发挥了重要作用。",
+        "image": "https://p5.img.cctvpic.com/photoworkspace/2026/12/07/2026120719441863579.jpg"
+      }
+    ],
+    "generated": "2026-12-07 20:00"
   }
 }
