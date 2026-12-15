@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-15",
+  "weekday": "周二",
+  "morning": {
+    "news": [
+      {
+        "title": "文博日历丨一到冬天 这件盘子上的梅花就“开”了",
+        "url": "https://news.cctv.com/2026/12/15/ARTIoVsCZ87YIUA2roKbx0BV261215.shtml",
+        "time": "2026-12-15 07:39:45",
+        "summary": "一到冬天，自然想到了梅，瓷器里的梅花有多美，冰裂纵横处，朵朵梅花开。三个看点带你认识清康熙仿成化款青花冰梅纹盘。",
+        "image": "https://p5.img.cctvpic.com/photoworkspace/2026/12/15/2026121507362353871.jpg"
+      },
+      {
+        "title": "这种蔬菜降压降脂还增强免疫力 可惜营养丰富的部分总是被扔掉",
+        "url": "https://news.cctv.com/2026/12/15/ARTI5EAsxytENOOQuBoUVDN3261215.shtml",
+        "time": "2026-12-15 07:33:58",
+        "summary": "芹菜叶往往是每次择菜时被丢掉的部分，因为它的风味过于突出，而且茎和叶炒熟需要的时间相差较大。可芹菜叶不但能吃，部分营养素含量甚至比芹菜茎还要高。",
+        "image": "https://p5.img.cctvpic.com/photoworkspace/2026/12/15/2026121507282439122.jpg"
+      },
+      {
+        "title": "壹视界·微视频｜习主席G20峰会讲话高频词中的“中国智慧”",
+        "url": "https://news.cctv.com/2026/12/15/ARTIRl63j1UHowdHlpmXrP1a261215.shtml",
+        "time": "2026-12-15 07:30:35",
+        "summary": "2013年以来，习近平主席多次出席或主持二十国集团领导人峰会，就世界经济与全球治理的共同关切，提出倡议、推动合作、传递信心。",
+        "image": "https://p3.img.cctvpic.com/photoworkspace/2026/12/15/2026121506515983258.jpg"
+      },
+      {
+        "title": "沙特主导联军称挫败胡塞武装针对利雅得的袭击企图",
+        "url": "https://news.cctv.com/2026/12/15/ARTIJqvnaAuK671n68Npv0oi261215.shtml",
+        "time": "2026-12-15 07:26:19",
+        "summary": "沙特阿拉伯主导的多国联军发言人图尔基·马利基14日晚在社交媒体上说，联军当天挫败一起也门胡塞武装针对沙特首都利雅得一处民用设施的无人机袭击企图。",
+        "image": "https://p4.img.cctvpic.com/photoworkspace/2026/12/15/2026121507260390852.jpg"
+      },
+      {
+        "title": "习近平出席二十国集团领导人第二十一次峰会并发表重要讲话",
+        "url": "https://news.cctv.com/2026/12/15/ARTIPlyXJKnZYyFYl5KISsTq261215.shtml",
+        "time": "2026-12-15 07:20:16",
+        "summary": "当地时间12月14日上午，国家主席习近平在迈阿密出席二十国集团领导人第二十一次峰会。",
+        "image": "https://p1.img.cctvpic.com/photoworkspace/2026/12/15/2026121507181754284.jpg"
+      }
+    ],
+    "generated": "2026-12-15 08:00"
+  }
+}
