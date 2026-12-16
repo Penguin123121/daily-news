@@ -40,5 +40,45 @@
       }
     ],
     "generated": "2026-12-15 08:00"
+  },
+  "evening": {
+    "news": [
+      {
+        "title": "夜访宁夏西吉县地震安置点",
+        "url": "https://photo.cctv.com/2026/12/15/PHOAaq2umFWqOk0iDZ5CxM36261215.shtml",
+        "time": "2026-12-15 12:00:29",
+        "summary": "12月14日甘肃省白银市会宁县发生5.8级地震后，距震中约37公里的宁夏固原市西吉县迅速组织开展群众转移安置工作。当地相关部门设立临时安置点，采取就近安置与转运宾馆安置相结合的方式，安置因房屋受损暂时无法居家生活的群众，统筹调配各类生活物资，在寒冷冬夜里全力保障受灾群众基本生活。",
+        "image": "https://p2.img.cctvpic.com/photoworkspace/2026/12/15/2026121511442575734.png"
+      },
+      {
+        "title": "双子座流星雨闪耀夜空",
+        "url": "https://photo.cctv.com/2026/12/15/PHOA6q6XJQS49pTJE5sEV2EU261215.shtml",
+        "time": "2026-12-15 14:24:05",
+        "summary": "12月14日晚，年度“流量冠军”双子座流星雨迎来极大。据介绍，双子座流星雨活跃期为每年12月上旬至中旬，具有流量充沛、速度适中、亮度出众、火流星较多等特点。",
+        "image": "https://p2.img.cctvpic.com/photoworkspace/2026/12/15/2026121514170051109.jpg"
+      },
+      {
+        "title": "云南南涧：无量山冬樱盛开",
+        "url": "https://photo.cctv.com/2026/12/15/PHOAAfdc1NSNQSteejiToGtc261215.shtml",
+        "time": "2026-12-15 12:01:43",
+        "summary": "近日，云南省大理白族自治州南涧县无量山樱花谷冬樱花陆续绽放，美景如画。",
+        "image": "https://p1.img.cctvpic.com/photoworkspace/2026/12/15/2026121511472224474.png"
+      },
+      {
+        "title": "北京：冬至临近 颐和园十七孔桥“金光穿洞”景观迎最佳观赏期",
+        "url": "https://photo.cctv.com/2026/12/15/PHOAaxRwZi2jIpI7tK92tNOc261215.shtml",
+        "time": "2026-12-15 12:07:13",
+        "summary": "随着冬至临近，北京颐和园十七孔桥“金光穿洞”景观迎来最佳观赏期。",
+        "image": "https://p2.img.cctvpic.com/photoworkspace/2026/12/15/2026121511535283940.jpg"
+      },
+      {
+        "title": "安徽淮北：雪后相山国家森林公园风光",
+        "url": "https://photo.cctv.com/2026/12/15/PHOAIg7t76R1Y67jVsKL0KOg261215.shtml",
+        "time": "2026-12-15 12:05:38",
+        "summary": "安徽淮北，航拍相山国家森林公园。雪后初霁，群山晶莹素裹，与远处鳞次栉比的城市建筑交相辉映。不少市民游客慕名而来踏雪赏景，为静谧的冬日山林增添了勃勃生机，勾勒出一幅“城在森林中、森林在城中”的生态画卷。",
+        "image": "https://p2.img.cctvpic.com/photoworkspace/2026/12/15/2026121511512674614.jpg"
+      }
+    ],
+    "generated": "2026-12-15 20:00"
   }
 }

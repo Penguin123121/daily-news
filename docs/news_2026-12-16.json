@@ -40,5 +40,45 @@
       }
     ],
     "generated": "2026-12-16 08:00"
+  },
+  "evening": {
+    "news": [
+      {
+        "title": "北京：冬日迷人的雾凇美景",
+        "url": "https://photo.cctv.com/2026/12/16/PHOAk5a5g8QUFnzCGxETuOPa261216.shtml",
+        "time": "2026-12-16 10:02:55",
+        "summary": "近期，随着气温下降等原因，北京市怀柔区汤河口镇出现雾凇美景。",
+        "image": "https://p3.img.cctvpic.com/photoworkspace/2026/12/16/2026121610023537345.jpg"
+      },
+      {
+        "title": "云南弥勒：油菜花开游人来",
+        "url": "https://photo.cctv.com/2026/12/16/PHOAICVrgumU63J9MkAoV984261216.shtml",
+        "time": "2026-12-16 10:23:03",
+        "summary": "12月15日，云南弥勒西三镇蚂蚁村，冬日时节田园油菜花竞相绽放，为乡村增添一道亮丽风景，吸引游人赏花拍照游玩，尽享乡村田园休闲时光。",
+        "image": "https://p5.img.cctvpic.com/photoworkspace/2026/12/16/2026121610224648073.jpg"
+      },
+      {
+        "title": "山西运城：盐湖绽放“硝花”景观",
+        "url": "https://photo.cctv.com/2026/12/16/PHOAS6QpUoEjmmJbMKMuvqed261216.shtml",
+        "time": "2026-12-16 10:18:23",
+        "summary": "12月15日，山西运城，受低温天气影响，运城盐湖呈现独特的冬季“硝花”景观。洁白晶莹的硝花在卤水中舒展，宛如珊瑚枝蔓向四周延伸；水下结晶与水面倒影相映成趣。",
+        "image": "https://p2.img.cctvpic.com/photoworkspace/2026/12/16/2026121610180765349.jpg"
+      },
+      {
+        "title": "上海：2027豫园灯会灯彩景观陆续亮相",
+        "url": "https://photo.cctv.com/2026/12/16/PHOAawnEAxPL33oslsB5DjRt261216.shtml",
+        "time": "2026-12-16 10:12:32",
+        "summary": "12月15日，上海，夜幕下的豫园商城华灯璀璨，部分安装就位的豫园灯会民俗灯彩在古建筑灯光映衬下更显流光溢彩，凝晖路上的敦煌飞天和九曲桥畔的《山海经》神兽造型灯彩已陆续亮相，其中生肖羊尤为引人注目，引来中外游客纷纷拍照打卡。",
+        "image": "https://p3.img.cctvpic.com/photoworkspace/2026/12/16/2026121610121234620.jpg"
+      },
+      {
+        "title": "习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统丘皮奇致慰问电",
+        "url": "https://news.cctv.com/2026/12/16/ARTI5VtlHhwnN23IJ3T23Zx1261216.shtml",
+        "time": "2026-12-16 19:52:48",
+        "summary": "12月14日，国家主席习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统丘皮奇致慰问电。",
+        "image": "https://p5.img.cctvpic.com/photoworkspace/2026/12/16/2026121619402355769.jpg"
+      }
+    ],
+    "generated": "2026-12-16 20:00"
   }
 }

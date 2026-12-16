@@ -40,5 +40,45 @@
       }
     ],
     "generated": "2026-12-14 08:00"
+  },
+  "evening": {
+    "news": [
+      {
+        "title": "哈尔滨：网红大雪人回归 游客扎堆打卡",
+        "url": "https://photo.cctv.com/2026/12/14/PHOAQxtu51xIXXU8VOVKqJsv261214.shtml",
+        "time": "2026-12-14 14:39:02",
+        "summary": "12月14日，哈尔滨“网红”的大雪人如约正式亮相松花江畔，吸引市民游客前来打卡拍照。",
+        "image": "https://p3.img.cctvpic.com/photoworkspace/2026/12/14/2026121414345035064.jpg"
+      },
+      {
+        "title": "内蒙古克什克腾旗：乌兰布统草原冬日雪原风光",
+        "url": "https://photo.cctv.com/2026/12/14/PHOAoBKqQQWBzwI6HpcFlQfm261214.shtml",
+        "time": "2026-12-14 11:25:19",
+        "summary": "内蒙古克什克腾旗乌兰布统草原，一场落雪为旷野铺展素色长卷。白雪漫过起伏的坡地，消去夏秋草木纷繁的色彩，只留一片清简辽阔。雪覆旷野、远山与林间构成冬日雪原图景。",
+        "image": "https://p1.img.cctvpic.com/photoworkspace/2026/12/14/2026121411052480659.jpg"
+      },
+      {
+        "title": "安徽芜湖：冬韵长江 候鸟翔集",
+        "url": "https://photo.cctv.com/2026/12/14/PHOAJUhoahuUwLNKA6b0t4qe261214.shtml",
+        "time": "2026-12-14 11:23:11",
+        "summary": "安徽芜湖繁昌区和鸠江区交界的长江岸线滩涂湿地上，栖息、游弋、觅食、嬉戏的天鹅、鹭鸟、野鸭等候鸟与江面上行驶的船舶相映成景，构成了一幅人与自然和谐共生的生态画卷。",
+        "image": "https://p4.img.cctvpic.com/photoworkspace/2026/12/14/2026121411023391436.jpg"
+      },
+      {
+        "title": "长城烽燧与双子座流星雨同框",
+        "url": "https://photo.cctv.com/2026/12/14/PHOAJdf0MvWrjLUPwB3tPcxx261214.shtml",
+        "time": "2026-12-14 11:21:47",
+        "summary": "双子座流星雨的活跃期为每年12月上旬至中旬，通常在14日前后迎来极大，它与象限仪座流星雨、英仙座流星雨并称为北半球三大流星雨。",
+        "image": "https://p3.img.cctvpic.com/photoworkspace/2026/12/14/2026121410593254648.png"
+      },
+      {
+        "title": "甘肃临泽：冬日徒步健身赏景悦身心",
+        "url": "https://photo.cctv.com/2026/12/14/PHOAdSsCrQ3VTy0l6zImnEaP261214.shtml",
+        "time": "2026-12-14 11:15:36",
+        "summary": "近日，甘肃省张掖市临泽县七彩丹霞景区内，千名徒步爱好者们展开冬日6.5公里徒步健身赏景体验活动。",
+        "image": "https://p2.img.cctvpic.com/photoworkspace/2026/12/14/2026121412023577813.jpg"
+      }
+    ],
+    "generated": "2026-12-14 20:00"
   }
 }
