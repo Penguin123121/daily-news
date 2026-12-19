@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-20",
+  "weekday": "周日",
+  "morning": {
+    "news": [
+      {
+        "title": "雨雪冰冻天气来袭 各地积极应对",
+        "url": "https://news.cctv.com/2026/12/20/ARTIK2bZgOM6RKAg3DEQo1jm261219.shtml",
+        "time": "2026-12-20 00:49:58",
+        "summary": "中央气象台12月19日继续发布暴雪、低温、冰冻黄色预警，各地各部门积极应对，减少雨雪冰冻带来的不利影响。",
+        "image": "https://p5.img.cctvpic.com/photoworkspace/2026/12/19/2026121922472089013.png"
+      },
+      {
+        "title": "孟加拉国安全部队与前总理哈西娜支持者冲突致5死",
+        "url": "https://news.cctv.com/2026/12/20/ARTIodiunEFonqy2ZId7Bu2j261220.shtml",
+        "time": "2026-12-20 00:49:45",
+        "summary": "据孟加拉国媒体19日报道，该国安全部队当天在该国中部与前总理哈西娜的支持者发生冲突，造成5人死亡、50多人受伤。",
+        "image": "https://p2.img.cctvpic.com/photoworkspace/2026/12/20/2026122000492971174.jpg"
+      },
+      {
+        "title": "东观军情 | 一边喊缺钱 一边扩舰队：日本打的什么算盘？",
+        "url": "https://news.cctv.com/2026/12/20/ARTIX8BXE1uhaF1sEFMoFbwv261220.shtml",
+        "time": "2026-12-20 00:13:21",
+        "summary": "一段时间以来，日本右翼势力加速推进“再军事化”动作频频，扩编舰队的行径十分危险，值得地区国家高度警惕。",
+        "image": "https://p1.img.cctvpic.com/photoworkspace/2026/12/20/2026122000074918364.png"
+      },
+      {
+        "title": "中国第43次南极考察：第三代“雪豹”6×6轮式载具投入应用验证",
+        "url": "https://news.cctv.com/2026/12/19/ARTIZXrroeT9pokxj0UDDjle261219.shtml",
+        "time": "2026-12-20 00:05:15",
+        "summary": "全新一代“雪豹”车在动力等关键系统方面进行全新设计，整台车动力性能提升30%，增加到143千瓦，适应海拔4000多米的昆仑站高原作业。",
+        "image": "https://p2.img.cctvpic.com/photoworkspace/2026/12/19/2026121923540444390.png"
+      },
+      {
+        "title": "考研遇上南方雨雪天 考前出行这几件事要注意",
+        "url": "https://news.cctv.com/2026/12/19/ARTItyt6LOiyj0I7AcwHCsYd261219.shtml",
+        "time": "2026-12-19 23:30:41",
+        "summary": "19日，2027年全国硕士研究生招生考试正式开考。",
+        "image": "https://p2.img.cctvpic.com/photoworkspace/2026/12/19/2026121923300638372.jpg"
+      }
+    ],
+    "generated": "2026-12-20 08:00"
+  }
+}
