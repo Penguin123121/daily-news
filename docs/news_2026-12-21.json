@@ -40,5 +40,45 @@
       }
     ],
     "generated": "2026-12-21 08:00"
+  },
+  "evening": {
+    "news": [
+      {
+        "title": "庐山雪后初晴",
+        "url": "https://photo.cctv.com/2026/12/21/PHOAUz5I7TRXpSkmULpUJdFq261221.shtml",
+        "time": "2026-12-21 10:29:04",
+        "summary": "近日，江西庐山景区雪后初晴，漫山银装素裹，景色宜人。",
+        "image": "https://p2.img.cctvpic.com/photoworkspace/2026/12/21/2026122110284724653.jpg"
+      },
+      {
+        "title": "江苏泗洪：湿地冬景入画来",
+        "url": "https://photo.cctv.com/2026/12/21/PHOAqhLj3TnIfnEQolPzI0o1261221.shtml",
+        "time": "2026-12-21 10:40:37",
+        "summary": "12月20日，江苏省泗洪洪泽湖湿地景区临淮段层林尽染、色彩斑斓，澄澈湖水与红色水杉交相辉映。游客徜徉林间，乘坐小火车，游大湿地、做深呼吸，尽享如诗冬景。",
+        "image": "https://p1.img.cctvpic.com/photoworkspace/2026/12/21/2026122110402025296.jpg"
+      },
+      {
+        "title": "山东日照：山海晨光起 渔舟向海行",
+        "url": "https://photo.cctv.com/2026/12/21/PHOAejUcm6uwH7irxoh5ratW261221.shtml",
+        "time": "2026-12-21 10:37:44",
+        "summary": "12月20日清晨，山东日照山海天一级渔港迎来日出。一轮朝阳跃出海面，鎏金霞光铺满滩涂，灯塔静立防波堤上，潮水退去的湿地倒映着暖阳。伴着晨光，渔船缓缓驶出港湾，渔民迎着朝阳奔赴海上，开启一天的捕捞劳作。",
+        "image": "https://p2.img.cctvpic.com/photoworkspace/2026/12/21/2026122110372762513.jpg"
+      },
+      {
+        "title": "长沙：雪后湿地公园风光",
+        "url": "https://photo.cctv.com/2026/12/21/PHOAdLAiweTeZ7FhH4fqQfO0261221.shtml",
+        "time": "2026-12-21 10:33:51",
+        "summary": "12月20日，长沙，雪后的望城区大泽湖近自然湿地公园宛如一幅水墨画，为静谧的冬日增添了勃勃生机。",
+        "image": "https://p1.img.cctvpic.com/photoworkspace/2026/12/21/2026122110333134493.jpg"
+      },
+      {
+        "title": "一批新装备投入中国第43次南极考察任务",
+        "url": "https://news.cctv.com/2026/12/21/ARTIbRTLuYhmYPVawyMXm5K2261221.shtml",
+        "time": "2026-12-21 19:57:54",
+        "summary": "日前，中国第43次南极考察队完成南极中山站区域卸货作业，一批新装备首次在南极大陆投入验证应用。",
+        "image": "https://p1.img.cctvpic.com/photoworkspace/2026/12/21/2026122119544688169.jpg"
+      }
+    ],
+    "generated": "2026-12-21 20:00"
   }
 }

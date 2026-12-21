@@ -40,5 +40,45 @@
       }
     ],
     "generated": "2026-12-20 08:00"
+  },
+  "evening": {
+    "news": [
+      {
+        "title": "黑龙江横道河子：虎虎生威",
+        "url": "https://photo.cctv.com/2026/12/20/PHOAuXdedzOFznJzQXK8a8nZ261220.shtml",
+        "time": "2026-12-20 10:05:39",
+        "summary": "横道河子东北虎林园位于黑龙江省牡丹江市海林市，占地面积38.7万平方米。冬日里，东北虎在户外打闹嬉戏，虎虎生威。",
+        "image": "https://p3.img.cctvpic.com/photoworkspace/2026/12/20/2026122010052187916.jpg"
+      },
+      {
+        "title": "内蒙古克什克腾旗：马踏雪花 惊雷奔涌",
+        "url": "https://photo.cctv.com/2026/12/20/PHOAw03iIZS1WhyYy6vOyejC261220.shtml",
+        "time": "2026-12-20 10:16:49",
+        "summary": "12月19日，内蒙古克什克腾旗小红山子嘎查，万马奔腾踏起漫天飞雪，上演壮美的雪原风光。",
+        "image": "https://p1.img.cctvpic.com/photoworkspace/2026/12/20/2026122010163241423.jpg"
+      },
+      {
+        "title": "江苏泗洪：洪泽湖湿地冬色风光",
+        "url": "https://photo.cctv.com/2026/12/20/PHOA1GrZIeEhQp1WztiEVkss261220.shtml",
+        "time": "2026-12-20 10:14:49",
+        "summary": "12月19日，江苏泗洪洪泽湖湿地国家级自然保护区临淮段，金色芦苇与澄澈湖水相映，碧波连绵，层次分明，勾勒出一幅清新灵动的生态画卷。",
+        "image": "https://p4.img.cctvpic.com/photoworkspace/2026/12/20/2026122010143312611.jpg"
+      },
+      {
+        "title": "四川大邑：西岭雪山迎来冰雪热潮",
+        "url": "https://photo.cctv.com/2026/12/20/PHOAt2PFeCZfclvpbkyfnDTT261220.shtml",
+        "time": "2026-12-20 10:12:21",
+        "summary": "12月19日，四川大邑，西岭雪山迎来降雪，漫山银装素裹，厚厚的积雪把景区装点成浪漫的南国冰雪童话世界，吸引不少成都及周边市民带着孩子前来赏雪、玩雪、体验滑雪，在皑皑白雪间感受冰雪乐趣。",
+        "image": "https://p4.img.cctvpic.com/photoworkspace/2026/12/20/2026122010120255544.jpg"
+      },
+      {
+        "title": "《尺牍情深——习近平书信里的故事》即将播出",
+        "url": "https://news.cctv.com/2026/12/20/ARTIxSHEHIbM5bieFFjOLBi5261220.shtml",
+        "time": "2026-12-20 19:50:09",
+        "summary": "由中央广播电视总台制作的特别节目《尺牍情深——习近平书信里的故事》，将于12月21日起在总台央视综合频道晚八点档首播。",
+        "image": "https://p2.img.cctvpic.com/photoworkspace/2026/12/20/2026122019474936411.jpg"
+      }
+    ],
+    "generated": "2026-12-20 20:00"
   }
 }
