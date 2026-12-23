@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-24",
+  "weekday": "周四",
+  "morning": {
+    "news": [
+      {
+        "title": "我国生成式AI用户超7亿人 赋能产业与消费升级",
+        "url": "https://news.cctv.com/2026/12/24/ARTIrXaEn2wEGcXw61Fe62o3261223.shtml",
+        "time": "2026-12-24 02:02:30",
+        "summary": "12月23日下午，第58次《中国互联网络发展状况统计报告》在北京发布。《报告》显示，截至2026年9月，我国网民规模达11.34亿人，互联网普及率达80.7%；生成式人工智能用户规模超7亿人，较2025年12月增长1.09亿人，增长率达18.1%。",
+        "image": "https://p2.img.cctvpic.com/photoworkspace/2026/12/23/2026122323093289839.jpg"
+      },
+      {
+        "title": "野猪频繁现身城区 南京多管齐下守住生态与市民安全底线",
+        "url": "https://news.cctv.com/2026/12/24/ARTI0Mx5yHJaFkMcVPrLXUET261223.shtml",
+        "time": "2026-12-24 02:02:20",
+        "summary": "近段时间，南京紫金山、老山等山林周边，以及部分主城区道路、小区、绿化带，不时出现野猪的身影。野猪频繁下山，横穿马路给行车带来的安全隐患、小区里与之偶遇的风险，实实在在摆在了市民面前。",
+        "image": "https://p5.img.cctvpic.com/photoworkspace/2026/12/23/2026122322584032551.jpg"
+      },
+      {
+        "title": "列国鉴丨年终观察：欧洲多国选举如何影响欧盟棋盘",
+        "url": "https://news.cctv.com/2026/12/24/ARTI2tO28DheSRsMa8T10QiW261223.shtml",
+        "time": "2026-12-24 02:02:08",
+        "summary": "这一年，欧洲多国选举产生的政治震荡已跨越国界，传导至布鲁塞尔的谈判桌，牵动欧盟的内外政策走向。",
+        "image": "https://p3.img.cctvpic.com/photoworkspace/2026/12/23/2026122322562641700.jpg"
+      },
+      {
+        "title": "三位航天员返回地球后首次公开亮相",
+        "url": "https://news.cctv.com/2026/12/24/ARTIPDBNELN65nMVSnkrcs9s261223.shtml",
+        "time": "2026-12-24 01:01:55",
+        "summary": "12月23日下午，国务院新闻办公室举行中外记者见面会。航天员张志远、黎家盈、穆罕默德·齐尚·阿里返回地球后首次公开亮相。",
+        "image": "https://p2.img.cctvpic.com/photoworkspace/2026/12/23/2026122322464263917.jpg"
+      },
+      {
+        "title": "以总理：美若停止对以军援会有“严重问题”",
+        "url": "https://news.cctv.com/2026/12/23/ARTI71P9fTgBGweInZ8ejL8O261223.shtml",
+        "time": "2026-12-23 22:42:12",
+        "summary": "据以色列方面23日消息，以色列总理埃森科特22日在与美国总统特朗普会面后表示，如果美国在2027年停止对以色列的军事援助，将给以军带来“严重问题”。",
+        "image": "https://p5.img.cctvpic.com/photoworkspace/2026/12/23/2026122322413957611.jpg"
+      }
+    ],
+    "generated": "2026-12-24 08:00"
+  }
+}
