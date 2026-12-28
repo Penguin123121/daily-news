@@ -40,5 +40,45 @@
       }
     ],
     "generated": "2026-12-27 08:00"
+  },
+  "evening": {
+    "news": [
+      {
+        "title": "天鹅湖畔 雪景如画",
+        "url": "https://photo.cctv.com/2026/12/27/PHOAzpnfVYDwE52Egwm4WR97261227.shtml",
+        "time": "2026-12-27 11:10:46",
+        "summary": "12月26日，受寒潮天气影响，山东省荣成市出现大范围降雪。荣成大天鹅国家级自然保护区天鹅湖等区域银装素裹，成群的大天鹅或漫步、或游弋、或觅食、或飞舞，与皑皑雪景相映成趣。",
+        "image": "https://p2.img.cctvpic.com/photoworkspace/2026/12/27/2026122710551173187.jpg"
+      },
+      {
+        "title": "吉林长白山点亮雪雕版“云顶天宫”",
+        "url": "https://photo.cctv.com/2026/12/27/PHOAlJwuW8aVhelBJR0IRv6Y261227.shtml",
+        "time": "2026-12-27 11:35:15",
+        "summary": "12月26日晚，吉林长白山新落成的高30米、宽70米、用雪量10万立方米的雪雕版“云顶天宫”正式点亮。",
+        "image": "https://p2.img.cctvpic.com/photoworkspace/2026/12/27/2026122711033918891.jpg"
+      },
+      {
+        "title": "安徽岳西：流水养鱼 渔茶相融",
+        "url": "https://photo.cctv.com/2026/12/27/PHOAw8wIEzDVZm04yWexdkoK261227.shtml",
+        "time": "2026-12-27 11:23:18",
+        "summary": "安徽岳西一处流水养鱼基地内，错落的养殖池与周边茶园相融相映，勾勒出一幅产业兴农的乡村生态画卷。",
+        "image": "https://p1.img.cctvpic.com/photoworkspace/2026/12/27/2026122711005082883.jpg"
+      },
+      {
+        "title": "我国成功发射遥感五十六号04-09星",
+        "url": "https://photo.cctv.com/2026/12/27/PHOAbGLKNoaGG5T7A4XejfBV261227.shtml",
+        "time": "2026-12-27 11:22:36",
+        "summary": "12月26日19时40分，我国在酒泉卫星发射中心使用长征四号乙运载火箭，成功将遥感五十六号04-09星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。",
+        "image": "https://p2.img.cctvpic.com/photoworkspace/2026/12/27/2026122710583219578.jpg"
+      },
+      {
+        "title": "【新思想引领新征程】服务贸易提质向优 开放活力加速释放",
+        "url": "https://news.cctv.com/2026/12/27/ARTInrPBEevd6LsffkzIBsgO261227.shtml",
+        "time": "2026-12-27 19:37:06",
+        "summary": "习近平总书记指出，主动扩大优质服务进口，鼓励扩大知识密集型服务出口，以中国大市场机遇为世界提供新的发展动力，以高质量发展为全球提供更多更好的中国服务。今年以来，我国服务贸易保持较快增长，结构持续向优，进出口双向发力，竞争力不断提升，为加快建设贸易强国提供有力支撑。",
+        "image": "https://p4.img.cctvpic.com/photoworkspace/2026/12/27/2026122719324343646.jpg"
+      }
+    ],
+    "generated": "2026-12-27 20:00"
   }
 }

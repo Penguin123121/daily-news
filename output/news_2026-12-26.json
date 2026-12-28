@@ -40,5 +40,45 @@
       }
     ],
     "generated": "2026-12-26 08:00"
+  },
+  "evening": {
+    "news": [
+      {
+        "title": "第56届成都灯会亮灯开幕",
+        "url": "https://photo.cctv.com/2026/12/26/PHOAq1IhfqQq0d7zAgVNdJtN261226.shtml",
+        "time": "2026-12-26 11:52:11",
+        "summary": "12月25日晚，第56届成都灯会在东安湖公园溪峰岛拉开帷幕。灯会占地330余亩，共设置六大主题游览区，展出500余组各式灯组及现代光影，与数千盏灯笼相映成趣。",
+        "image": "https://p2.img.cctvpic.com/photoworkspace/2026/12/26/2026122611065688135.jpg"
+      },
+      {
+        "title": "重庆酉阳：高山现冰瀑雾凇风光",
+        "url": "https://photo.cctv.com/2026/12/26/PHOAqMmcEQWG7oA3DI7GXygq261226.shtml",
+        "time": "2026-12-26 11:38:16",
+        "summary": "12月25日，重庆酉阳青华林场山间峡谷出现冰瀑雾凇景观。嶙峋石柱上挂满晶莹冰柱，树木凝霜裹雪，银装素裹。",
+        "image": "https://p2.img.cctvpic.com/photoworkspace/2026/12/26/2026122611032981329.jpg"
+      },
+      {
+        "title": "江苏如皋：外城河冬景风光",
+        "url": "https://photo.cctv.com/2026/12/26/PHOAzhZtArwjxAphVZwsSxgd261226.shtml",
+        "time": "2026-12-26 11:53:45",
+        "summary": "江苏如皋外城河风光带上，蜿蜒的水杉林层林尽染、色彩艳丽，在冬日暖阳下彰显生态城市秀美的“杉”水画卷。",
+        "image": "https://p2.img.cctvpic.com/photoworkspace/2026/12/26/2026122611083812299.jpg"
+      },
+      {
+        "title": "江苏南通：生肖羊“上新”迎新年",
+        "url": "https://photo.cctv.com/2026/12/26/PHOAquKY4XhSGDpImCsqxVkZ261226.shtml",
+        "time": "2026-12-26 11:51:03",
+        "summary": "随着农历羊年将至，年货市场年味渐浓。江苏南通如皋市多家商场超市在显眼位置摆满生肖羊毛绒玩偶、挂件、玩具等产品，吸引不少市民驻足观赏、选购，喜迎新年的到来。",
+        "image": "https://p1.img.cctvpic.com/photoworkspace/2026/12/26/2026122611050527698.jpg"
+      },
+      {
+        "title": "【新思想引领新征程】用心用情守护灾区群众温暖过冬",
+        "url": "https://news.cctv.com/2026/12/26/ARTIKCvpmGJgHZt2sBhuZqYl261226.shtml",
+        "time": "2026-12-26 19:56:18",
+        "summary": "受灾群众的安危冷暖，始终是习近平总书记深深的牵挂，他强调，各级党委和政府要把工作进一步做细做实，把灾区群众的生产生活安排好。",
+        "image": "https://p2.img.cctvpic.com/photoworkspace/2026/12/26/2026122619323210446.jpg"
+      }
+    ],
+    "generated": "2026-12-26 20:00"
   }
 }
