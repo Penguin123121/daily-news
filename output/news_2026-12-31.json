@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-31",
+  "weekday": "周四",
+  "morning": {
+    "news": [
+      {
+        "title": "元旦将至 各地推出多彩民俗活动吸引游客打卡",
+        "url": "https://news.cctv.com/2026/12/31/ARTIP4rbnX33fFX2cz5a6905261230.shtml",
+        "time": "2026-12-31 01:56:07",
+        "summary": "从现在起至春节期间，陕西将围绕冰雪、民俗等主题，推出千余项文旅活动和系列惠民措施，持续丰富文旅供给。",
+        "image": "https://p3.img.cctvpic.com/photoworkspace/2026/12/30/2026123021542192057.jpg"
+      },
+      {
+        "title": "多项成果发布 我国智能机器人从技术突破走向规模化应用",
+        "url": "https://news.cctv.com/2026/12/31/ARTIorM0yPpOgn64JrtjvEY5261230.shtml",
+        "time": "2026-12-31 01:16:50",
+        "summary": "今年，由中央广播电视总台主办的《智竞未来——首届智能机器人应用技能大展》系列活动先后走进北京、杭州、南京、泰山等地，以实景竞技推动智能机器人加速落地。",
+        "image": "https://p1.img.cctvpic.com/photoworkspace/2026/12/30/2026123021144537745.jpg"
+      },
+      {
+        "title": "普京：俄方寻求持久、全面、和平解决乌克兰问题",
+        "url": "https://news.cctv.com/2026/12/31/ARTIbaiharmFiW3lieQtW0T9261231.shtml",
+        "time": "2026-12-31 00:19:48",
+        "summary": "俄罗斯总统助理乌沙科夫当地时间12月30日在新闻发布会上说，俄罗斯总统普京当天在与美国总统特朗普通电话时表示，俄罗斯寻求的并非短期停火，而是“持久、长期、全面、和平”地解决乌克兰问题。",
+        "image": "https://p2.img.cctvpic.com/photoworkspace/2026/12/31/2026123100191391823.jpg"
+      },
+      {
+        "title": "古巴国家主席：古巴无人机从未对美国造成威胁",
+        "url": "https://news.cctv.com/2026/12/31/ARTIIWwMNQSL2ua3YdnicIzs261231.shtml",
+        "time": "2026-12-31 00:17:19",
+        "summary": "古巴国家主席迪亚斯-卡内尔当地时间12月30日说，古巴的无人机从未对美国造成威胁，美国公开古巴无人机照片只是为其军事打击捏造理由。",
+        "image": "https://p3.img.cctvpic.com/photoworkspace/2026/12/31/2026123100142767426.jpg"
+      },
+      {
+        "title": "年轮2026丨这一年，AI变局给我们带来哪些变化？",
+        "url": "https://news.cctv.com/2026/12/31/ARTIUWu6l8bRacEeanz0NCk6261231.shtml",
+        "time": "2026-12-31 00:07:34",
+        "summary": "2026年，我国生成式人工智能用户规模突破7亿人。人形机器人全年产量预计突破10万台。AI+医疗、AI+数学、AI+科研、AI+生产……",
+        "image": "https://p2.img.cctvpic.com/photoworkspace/2026/12/31/2026123100025990318.jpg"
+      }
+    ],
+    "generated": "2026-12-31 08:00"
+  }
+}
