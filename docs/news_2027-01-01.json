@@ -1,0 +1,44 @@
+{
+  "date": "2027-01-01",
+  "weekday": "周五",
+  "morning": {
+    "news": [
+      {
+        "title": "听《万物在唱歌》 跨年晚会舞台一秒进入春天",
+        "url": "https://news.cctv.com/2027/01/01/ARTIpEgylBjLtF8FBAj0vie7261231.shtml",
+        "time": "2027-01-01 03:18:33",
+        "summary": "当万物都开始唱歌，新的一年也有了鲜活开场。黄子弘凡和AI歌手“大头针Official”共同唱响《万物在唱歌》，把自然界的欢乐用歌声表达了出来，在眼前勾勒出一幅幅美美与共的画面。一起听！",
+        "image": "https://p5.img.cctvpic.com/photoworkspace/2026/12/31/2026123122164139180.jpg"
+      },
+      {
+        "title": "橘红金粉染天际！大理洱海现绝美朝霞",
+        "url": "https://news.cctv.com/2027/01/01/ARTIn3WUY2TR5sxF8xSpCIIj261231.shtml",
+        "time": "2027-01-01 02:57:36",
+        "summary": "12月31日清晨，云南大理洱海被一场绝美朝霞唤醒。天边燃起橘红与金粉，倒映在澄澈湖面，水天一色，宛若仙境。",
+        "image": "https://p4.img.cctvpic.com/photoworkspace/2026/12/31/2026123122552651426.jpg"
+      },
+      {
+        "title": "骨质疏松 别等摔倒才发现",
+        "url": "https://news.cctv.com/2027/01/01/ARTIFUYF5u0SpfJo3eCIJX4l261231.shtml",
+        "time": "2027-01-01 01:25:35",
+        "summary": "冬季北方地区天气寒冷，叠加衣物增厚、路面湿滑等因素，老年人行动和平衡能力受到影响，跌倒风险明显上升，而骨质疏松会让骨骼脆性增加，一次轻微跌倒就可能造成骨折。专家提示，骨质疏松可防、可控、可治，关键在于早发现、早干预。冬季外出应尽量避开湿滑结冰路面，穿防滑鞋、放慢脚步，一旦跌倒不要急于起身，疑似骨折应及时就医。",
+        "image": "https://p2.img.cctvpic.com/photoworkspace/2026/12/31/2026123122250568429.jpg"
+      },
+      {
+        "title": "2027年1月1日起 一批国家标准将实施",
+        "url": "https://news.cctv.com/2027/01/01/ARTIOchpgVVzbz5vUbbEELyx261231.shtml",
+        "time": "2027-01-01 00:41:06",
+        "summary": "记者今天从国家标准委获悉，2027年1月1日起，55项强制性国家标准和133项推荐性国家标准开始实施，将为规范和助力新兴产业发展、推动实现“双碳”目标、满足人民对更加美好的生活需要等提供标准支撑。",
+        "image": "https://p3.img.cctvpic.com/photoworkspace/2026/12/31/2026123121402815350.jpg"
+      },
+      {
+        "title": "国产商用飞机C909和C919载客超5000万人次",
+        "url": "https://news.cctv.com/2027/01/01/ARTIRv92CFiXrwI6NKJWsGCS270101.shtml",
+        "time": "2027-01-01 00:24:50",
+        "summary": "2026年，我国国产商用飞机迎来多个重要里程碑。大飞机C919累计承运旅客突破千万人次，首次执飞国际商业航线。支线客机C909迎来商业运营十周年，已成为我国支线航空运输市场的主力机型。",
+        "image": "https://p1.img.cctvpic.com/photoworkspace/2027/01/01/2027010100233453515.jpg"
+      }
+    ],
+    "generated": "2027-01-01 08:00"
+  }
+}
